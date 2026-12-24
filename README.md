@@ -31,23 +31,51 @@
 
 ---
 
-### 🧰 Tech Stack & Tools
-
+### 🤖 AI Models
 <div align="center">
 
-| <img width="26" src="https://api.iconify.design/logos/visual-studio-code.svg" alt="VS Code"><br>VS Code | <img width="26" src="https://api.iconify.design/logos/opencode.svg" alt="OpenCode"><br>OpenCode | <img width="26" src="https://api.iconify.design/logos/hermes-agent.svg" alt="Hermes Agent"><br>Hermes | <img width="26" src="https://api.iconify.design/logos/deepseek.svg" alt="DeepSeek"><br>DeepSeek |
+| <img width="26" src="https://api.iconify.design/logos/deepseek.svg" alt="DeepSeek"><br>DeepSeek | <img width="26" src="https://api.iconify.design/logos/codex.svg" alt="Codex"><br>Codex | <img width="26" src="https://api.iconify.design/logos/qwen.svg" alt="Qwen"><br>Qwen | <img width="26" src="https://upload.wikimedia.org/wikipedia/commons/6/62/Zhipu_AI.png" alt="GLM"><br>GLM |
 |:---:|:---:|:---:|:---:|
-| <img width="26" src="https://api.iconify.design/logos/codex.svg" alt="Codex"><br>Codex | <img width="26" src="https://api.iconify.design/logos/qwen.svg" alt="Qwen"><br>Qwen | 9router | GLM |
 
 </div>
 
-### 💻 OS & Languages
+---
 
+### 🛠️ Coding Tools
 <div align="center">
 
-| <img width="26" src="https://api.iconify.design/logos/microsoft-windows.svg" alt="Windows"><br>Windows | <img width="26" src="https://api.iconify.design/devicon/linux.svg" alt="Linux (Debian)"><br>Linux (Debian) | <img width="26" src="https://api.iconify.design/logos/antigravity.svg" alt="Antigravity"><br>Antigravity | <img width="26" src="https://api.iconify.design/logos/python.svg" alt="Python"><br>Python |
-|:---:|:---:|:---:|:---:|
-| <img width="26" src="https://api.iconify.design/devicon/html5.svg" alt="HTML"><br>HTML | <img width="26" src="https://api.iconify.design/logos/nodejs.svg" alt="Node.js"><br>Node.js | <img width="26" src="https://api.iconify.design/logos/javascript.svg" alt="JavaScript"><br>JavaScript | <img width="26" src="https://api.iconify.design/devicon/css3.svg" alt="CSS"><br>CSS |
+| <img width="26" src="https://api.iconify.design/logos/visual-studio-code.svg" alt="VS Code"><br>VS Code | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router |
+|:---:|:---:|:---:|
+
+</div>
+
+---
+
+### 🧠 AI Agents
+<div align="center">
+
+| <img width="26" src="https://api.iconify.design/logos/hermes-agent.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://api.iconify.design/logos/antigravity.svg" alt="Antigravity"><br>Antigravity |
+|:---:|:---:|
+
+</div>
+
+---
+
+### 💻 Programming Languages
+<div align="center">
+
+| <img width="26" src="https://api.iconify.design/logos/python.svg" alt="Python"><br>Python | <img width="26" src="https://api.iconify.design/devicon/html5.svg" alt="HTML"><br>HTML | <img width="26" src="https://api.iconify.design/devicon/css3.svg" alt="CSS"><br>CSS | <img width="26" src="https://api.iconify.design/logos/javascript.svg" alt="JavaScript"><br>JavaScript | <img width="26" src="https://nodejs.org/static/images/favicons/favicon.png" alt="Node.js"><br>Node.js |
+|:---:|:---:|:---:|:---:|:---:|
+
+</div>
+
+---
+
+### 🖥️ OS
+<div align="center">
+
+| <img width="26" src="https://api.iconify.design/logos/microsoft-windows-icon.svg" alt="Windows"><br>Windows | <img width="26" src="https://api.iconify.design/logos/debian.svg" alt="Linux (Debian)"><br>Linux (Debian) |
+|:---:|:---:|
 
 </div>
 
