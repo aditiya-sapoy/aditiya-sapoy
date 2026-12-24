@@ -29,6 +29,7 @@
 ### Focus
 
 Agentic engineer — bangun dan bantu agen yang benar-benar jalan, bukan cuma demo.
+Reverse engineering — see my Threads showcase: RE Exambrowser with VM.
 
 ---
 
