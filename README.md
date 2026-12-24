@@ -20,8 +20,32 @@
 
 ### About
 
+- PKBM Umar Bin Abdul Aziz (Seen on NSPN Kemendikbud)
 - 2nd account of `aditiya-saputra`
 - Website: [aditiya-sapoy.github.io](https://aditiya-sapoy.github.io)
+
+---
+
+### Focus
+
+Agentic engineer — bangun dan bantu agen yang benar-benar jalan, bukan cuma demo.
+
+---
+
+### Tools
+
+<div align="center">
+
+<img src="https://img.shields.io/badge/VS%20Code-38BDF8?style=flat-square" alt="VS Code" />
+<img src="https://img.shields.io/badge/OpenCode-38BDF8?style=flat-square" alt="OpenCode" />
+<img src="https://img.shields.io/badge/Hermes%20Agent-38BDF8?style=flat-square" alt="Hermes Agent" />
+<img src="https://img.shields.io/badge/9router-38BDF8?style=flat-square" alt="9router" />
+<img src="https://img.shields.io/badge/DeepSeek-38BDF8?style=flat-square" alt="DeepSeek" />
+<img src="https://img.shields.io/badge/Codex-38BDF8?style=flat-square" alt="Codex" />
+<img src="https://img.shields.io/badge/Qwen-38BDF8?style=flat-square" alt="Qwen" />
+<img src="https://img.shields.io/badge/GLM-38BDF8?style=flat-square" alt="GLM" />
+
+</div>
 
 ---
 
