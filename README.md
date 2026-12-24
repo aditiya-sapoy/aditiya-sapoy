@@ -34,7 +34,7 @@
 ### 🤖 AI Models
 <div align="center">
 
-| <img width="26" src="https://api.iconify.design/logos/deepseek.svg" alt="DeepSeek"><br>DeepSeek | <img width="26" src="https://api.iconify.design/logos/codex.svg" alt="Codex"><br>Codex | <img width="26" src="https://api.iconify.design/logos/qwen.svg" alt="Qwen"><br>Qwen | <img width="26" src="https://upload.wikimedia.org/wikipedia/commons/6/62/Zhipu_AI.png" alt="GLM"><br>GLM |
+| <img width="26" src="https://thesvg.org/icons/deepseek/default.svg" alt="DeepSeek"><br>DeepSeek | <img width="26" src="https://thesvg.org/icons/openai/dark.svg" alt="Codex"><br>Codex | <img width="26" src="https://thesvg.org/icons/qwen/default.svg" alt="Qwen"><br>Qwen | <img width="26" src="https://thesvg.org/icons/zhipu/default.svg" alt="GLM"><br>GLM |
 |:---:|:---:|:---:|:---:|
 
 </div>
@@ -44,7 +44,7 @@
 ### 🛠️ Coding Tools
 <div align="center">
 
-| <img width="26" src="https://api.iconify.design/logos/visual-studio-code.svg" alt="VS Code"><br>VS Code | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router |
+| <img width="26" src="https://thesvg.org/icons/visual-studio-code/default.svg" alt="VS Code"><br>VS Code | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router |
 |:---:|:---:|:---:|
 
 </div>
@@ -54,7 +54,7 @@
 ### 🧠 AI Agents
 <div align="center">
 
-| <img width="26" src="https://api.iconify.design/logos/hermes-agent.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://api.iconify.design/logos/antigravity.svg" alt="Antigravity"><br>Antigravity |
+| <img width="26" src="https://thesvg.org/icons/hermes/default.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://thesvg.org/icons/google-antigravity/default.svg" alt="Antigravity"><br>Antigravity |
 |:---:|:---:|
 
 </div>
@@ -64,7 +64,7 @@
 ### 💻 Programming Languages
 <div align="center">
 
-| <img width="26" src="https://api.iconify.design/logos/python.svg" alt="Python"><br>Python | <img width="26" src="https://api.iconify.design/devicon/html5.svg" alt="HTML"><br>HTML | <img width="26" src="https://api.iconify.design/devicon/css3.svg" alt="CSS"><br>CSS | <img width="26" src="https://api.iconify.design/logos/javascript.svg" alt="JavaScript"><br>JavaScript | <img width="26" src="https://nodejs.org/static/images/favicons/favicon.png" alt="Node.js"><br>Node.js |
+| <img width="26" src="https://thesvg.org/icons/python/default.svg" alt="Python"><br>Python | <img width="26" src="https://thesvg.org/icons/html5/default.svg" alt="HTML"><br>HTML | <img width="26" src="https://thesvg.org/icons/css3/default.svg" alt="CSS"><br>CSS | <img width="26" src="https://thesvg.org/icons/javascript/default.svg" alt="JavaScript"><br>JavaScript | <img width="26" src="https://thesvg.org/icons/nodejs/default.svg" alt="Node.js"><br>Node.js |
 |:---:|:---:|:---:|:---:|:---:|
 
 </div>
@@ -74,7 +74,7 @@
 ### 🖥️ OS
 <div align="center">
 
-| <img width="26" src="https://api.iconify.design/logos/microsoft-windows-icon.svg" alt="Windows"><br>Windows | <img width="26" src="https://api.iconify.design/logos/debian.svg" alt="Linux (Debian)"><br>Linux (Debian) |
+| <img width="26" src="https://thesvg.org/icons/windows/default.svg" alt="Windows"><br>Windows | <img width="26" src="https://thesvg.org/icons/debian/default.svg" alt="Linux (Debian)"><br>Linux (Debian) |
 |:---:|:---:|
 
 </div>
