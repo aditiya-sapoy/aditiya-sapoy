@@ -6,6 +6,8 @@
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=aditiya-sapoy;Welcome+to+my+GitHub+profile" alt="Typing SVG" />
 </a>
 
+<div align="center">
+
 <img src="https://komarev.com/ghpvc/?username=aditiya-sapoy&label=Profile+views&style=flat-square&color=38bdf8" alt="profile views" />
 <a href="https://github.com/aditiya-sapoy?tab=followers">
   <img src="https://img.shields.io/github/followers/aditiya-sapoy?style=flat-square&color=38bdf8&label=Followers" alt="followers" />
