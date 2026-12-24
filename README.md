@@ -41,6 +41,16 @@
 
 </div>
 
+### 💻 OS & Languages
+
+<div align="center">
+
+| <img width="26" src="https://api.iconify.design/logos/microsoft-windows.svg" alt="Windows"><br>Windows | <img width="26" src="https://api.iconify.design/devicon/linux.svg" alt="Linux (Debian)"><br>Linux (Debian) | <img width="26" src="https://api.iconify.design/logos/antigravity.svg" alt="Antigravity"><br>Antigravity | <img width="26" src="https://api.iconify.design/logos/python.svg" alt="Python"><br>Python |
+|:---:|:---:|:---:|:---:|
+| <img width="26" src="https://api.iconify.design/devicon/html5.svg" alt="HTML"><br>HTML | <img width="26" src="https://api.iconify.design/logos/nodejs.svg" alt="Node.js"><br>Node.js | <img width="26" src="https://api.iconify.design/logos/javascript.svg" alt="JavaScript"><br>JavaScript | <img width="26" src="https://api.iconify.design/devicon/css3.svg" alt="CSS"><br>CSS |
+
+</div>
+
 ---
 
 ### 📊 GitHub Stats & Metrics
