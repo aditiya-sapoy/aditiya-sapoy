@@ -33,16 +33,14 @@
 
 ### 🛠️ Tech Stack & Tools
 
-<p align="center">
-  <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=flat-square&logo=visual-studio-code&logoColor=white" alt="VS Code" />
-  <img src="https://img.shields.io/badge/OpenCode-10B981?style=flat-square&logo=codeforces&logoColor=white" alt="OpenCode" />
-  <img src="https://img.shields.io/badge/Hermes%20Agent-38BDF8?style=flat-square&logo=openai&logoColor=white" alt="Hermes Agent" />
-  <img src="https://img.shields.io/badge/9router-6366F1?style=flat-square&logo=probot&logoColor=white" alt="9router" />
-  <img src="https://img.shields.io/badge/DeepSeek-2563EB?style=flat-square&logo=deepseek&logoColor=white" alt="DeepSeek" />
-  <img src="https://img.shields.io/badge/Codex-10A37F?style=flat-square&logo=openai&logoColor=white" alt="Codex" />
-  <img src="https://img.shields.io/badge/Qwen-FF6F61?style=flat-square&logo=qwen&logoColor=white" alt="Qwen" />
-  <img src="https://img.shields.io/badge/GLM-7C3AED?style=flat-square&logo=adafruit&logoColor=white" alt="GLM" />
-</p>
+<div align="center">
+
+| | | | |
+|:---:|:---:|:---:|:---:|
+| <img width="28" src="https://api.iconify.design/logos/visual-studio-code.svg" alt=""><br>**VS Code** | <img width="28" src="https://api.iconify.design/logos/opencode.svg" alt=""><br>**OpenCode** | <img width="28" src="https://api.iconify.design/mdi/robot.svg" alt=""><br>**Hermes Agent** | <img width="28" src="https://api.iconify.design/mdi/router-network.svg" alt=""><br>**9router** |
+| <img width="28" src="https://api.iconify.design/logos/deepseek.svg" alt=""><br>**DeepSeek** | <img width="28" src="https://api.iconify.design/logos/codex.svg" alt=""><br>**Codex** | <img width="28" src="https://api.iconify.design/logos/qwen.svg" alt=""><br>**Qwen** | <img width="28" src="https://api.iconify.design/mdi/cube-outline.svg" alt=""><br>**GLM** |
+
+</div>
 
 ---
 
