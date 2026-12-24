@@ -1,6 +1,6 @@
 <div align="center">
 
-# Muhammd Ridho Aditiya Saputra
+<h1 align="center">Muhammd Ridho Aditiya Saputra</h1>
 
 <a href="https://aditiya-sapoy.github.io">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=500&lines=aditiya-sapoy;Welcome+to+my+GitHub+profile" alt="Typing SVG" />
