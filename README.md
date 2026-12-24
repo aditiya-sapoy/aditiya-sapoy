@@ -3,7 +3,7 @@
 <h1 align="center">Muhammd Ridho Aditiya Saputra</h1>
 
 <a href="https://aditiya-sapoy.github.io">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=38BDF8&center=true&vCenter=true&width=550&lines=aditiya-sapoy;Agentic+Engineer+%26+Reverse+Engineer;Welcome+to+my+GitHub+profile" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1000&color=38BDF8&center=true&vCenter=true&width=520&lines=aditiya-sapoy;Agentic+Engineer+%26+Reverse+Engineer;Welcome+to+my+GitHub+profile" alt="Typing SVG" />
 </a>
 
 <p align="center">
@@ -19,8 +19,8 @@
 ---
 
 ### 🏛️ Education & Background
-- **PKBM Umar Bin Abdul Aziz** ([NPSN P9998221 Kemdikbud](https://referensi.data.kemendikdasmen.go.id/satpen/detail/P9998221)) — *Cikupa, Kab. Tangerang, Banten*
-- **Alternative Account:** [@aditiya-saputra](https://github.com/aditiya-saputra)
+- **PKBM Umar Bin Abdul Aziz** ([NPSN P9998221](https://referensi.data.kemendikdasmen.go.id/satpen/detail/P9998221)) — *Cikupa, Kab. Tangerang, Banten*
+- **Alternative Account:** `@aditiya-saputra`
 - **Portfolio / Blog:** [aditiya-sapoy.github.io](https://aditiya-sapoy.github.io)
 
 ---
@@ -35,9 +35,9 @@
 
 <div align="center">
 
-| <img width="30" src="https://api.iconify.design/logos/visual-studio-code.svg" alt="VS Code"><br>**VS Code** | <img width="30" src="https://api.iconify.design/logos/opencode.svg" alt="OpenCode"><br>**OpenCode** | <img width="30" src="https://api.iconify.design/logos/hermes-agent.svg" alt="Hermes Agent"><br>**Hermes Agent** | <img width="30" src="https://api.iconify.design/logos/deepseek.svg" alt="DeepSeek"><br>**DeepSeek** |
+| <img width="26" src="https://api.iconify.design/logos/visual-studio-code.svg" alt="VS Code"><br>VS Code | <img width="26" src="https://api.iconify.design/logos/opencode.svg" alt="OpenCode"><br>OpenCode | <img width="26" src="https://api.iconify.design/logos/hermes-agent.svg" alt="Hermes Agent"><br>Hermes | <img width="26" src="https://api.iconify.design/logos/deepseek.svg" alt="DeepSeek"><br>DeepSeek |
 |:---:|:---:|:---:|:---:|
-| <img width="30" src="https://api.iconify.design/logos/codex.svg" alt="Codex"><br>**Codex** | <img width="30" src="https://api.iconify.design/logos/qwen.svg" alt="Qwen"><br>**Qwen** | **9router** | **GLM** |
+| <img width="26" src="https://api.iconify.design/logos/codex.svg" alt="Codex"><br>Codex | <img width="26" src="https://api.iconify.design/logos/qwen.svg" alt="Qwen"><br>Qwen | 9router | GLM |
 
 </div>
 
