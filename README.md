@@ -34,7 +34,7 @@
 ### 🤖 AI Models
 <div align="center">
 
-| <img width="26" src="https://thesvg.org/icons/deepseek/default.svg" alt="DeepSeek"><br>DeepSeek | <img width="26" src="https://thesvg.org/icons/qwen/default.svg" alt="Qwen"><br>Qwen | <img width="26" src="https://thesvg.org/icons/zhipu/default.svg" alt="GLM"><br>GLM | <img width="26" src="https://thesvg.org/icons/kimi/default.svg" alt="Kimi"><br>Kimi | <img width="26" src="https://thesvg.org/icons/minimax/default.svg" alt="MiniMax"><br>MiniMax | <img width="26" src="https://thesvg.org/icons/doubao/default.svg" alt="Doubao"><br>Doubao | <img width="26" src="https://thesvg.org/icons/hunyuan/default.svg" alt="Hunyuan"><br>Hunyuan | <img width="26" src="https://thesvg.org/icons/stepfun/default.svg" alt="StepFun"><br>StepFun | <img width="26" src="https://thesvg.org/icons/longcat/default.svg" alt="LongCat"><br>LongCat |
+| <img width="26" src="https://thesvg.org/icons/deepseek/default.svg" alt="DeepSeek"><br>DeepSeek | <img width="26" src="https://thesvg.org/icons/qwen/light.svg" alt="Qwen"><br>Qwen | <img width="26" src="https://thesvg.org/icons/zhipu/default.svg" alt="GLM"><br>GLM | <img width="26" src="https://thesvg.org/icons/kimi/default.svg" alt="Kimi"><br>Kimi | <img width="26" src="https://thesvg.org/icons/minimax/default.svg" alt="MiniMax"><br>MiniMax | <img width="26" src="https://thesvg.org/icons/doubao/default.svg" alt="Doubao"><br>Doubao | <img width="26" src="https://thesvg.org/icons/hunyuan/default.svg" alt="Hunyuan"><br>Hunyuan | <img width="26" src="https://thesvg.org/icons/stepfun/default.svg" alt="StepFun"><br>StepFun | <img width="26" src="https://thesvg.org/icons/longcat/default.svg" alt="LongCat"><br>LongCat |
 |:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|:---:|
 
 </div>
@@ -54,7 +54,7 @@
 ### 🧠 AI Agents
 <div align="center">
 
-| <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/hermes.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://thesvg.org/icons/openai/dark.svg" alt="Codex"><br>Codex | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router | <img width="26" src="https://thesvg.org/icons/google-antigravity/default.svg" alt="Antigravity"><br>Antigravity |
+| <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/hermes.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://thesvg.org/icons/openai/light.svg" alt="Codex"><br>Codex | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router | <img width="26" src="https://thesvg.org/icons/google-antigravity/default.svg" alt="Antigravity"><br>Antigravity |
 |:---:|:---:|:---:|:---:|:---:|
 
 </div>
