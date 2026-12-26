@@ -44,8 +44,8 @@
 ### 🛠️ AI Coding Tools
 <div align="center">
 
-| <img width="26" src="https://thesvg.org/icons/visual-studio-code/default.svg" alt="VS Code"><br>VS Code | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/hermes.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://thesvg.org/icons/openai/dark.svg" alt="Codex"><br>Codex |
-|:---:|:---:|:---:|:---:|:---:|
+| <img width="26" src="https://thesvg.org/icons/visual-studio-code/default.svg" alt="VS Code"><br>VS Code |
+|:---:|
 
 </div>
 
@@ -54,8 +54,8 @@
 ### 🧠 AI Agents
 <div align="center">
 
-| <img width="26" src="https://thesvg.org/icons/google-antigravity/default.svg" alt="Antigravity"><br>Antigravity |
-|:---:|
+| <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/hermes.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://thesvg.org/icons/openai/dark.svg" alt="Codex"><br>Codex | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router | <img width="26" src="https://thesvg.org/icons/google-antigravity/default.svg" alt="Antigravity"><br>Antigravity |
+|:---:|:---:|:---:|:---:|:---:|
 
 </div>
 
