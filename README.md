@@ -34,18 +34,18 @@
 ### 🤖 AI Models
 <div align="center">
 
-| <img width="26" src="https://thesvg.org/icons/deepseek/default.svg" alt="DeepSeek"><br>DeepSeek | <img width="26" src="https://thesvg.org/icons/openai/dark.svg" alt="Codex"><br>Codex | <img width="26" src="https://thesvg.org/icons/qwen/default.svg" alt="Qwen"><br>Qwen | <img width="26" src="https://thesvg.org/icons/zhipu/default.svg" alt="GLM"><br>GLM |
-|:---:|:---:|:---:|:---:|
+| <img width="26" src="https://thesvg.org/icons/deepseek/default.svg" alt="DeepSeek"><br>DeepSeek | <img width="26" src="https://thesvg.org/icons/qwen/default.svg" alt="Qwen"><br>Qwen | <img width="26" src="https://thesvg.org/icons/zhipu/default.svg" alt="GLM"><br>GLM |
+|:---:|:---:|:---:|
 
 </div>
 
 ---
 
-### 🛠️ Coding Tools
+### 🛠️ AI Coding Tools
 <div align="center">
 
-| <img width="26" src="https://thesvg.org/icons/visual-studio-code/default.svg" alt="VS Code"><br>VS Code | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router |
-|:---:|:---:|:---:|
+| <img width="26" src="https://thesvg.org/icons/visual-studio-code/default.svg" alt="VS Code"><br>VS Code | <img width="26" src="https://opencode.ai/favicon-v3.ico" alt="OpenCode"><br>OpenCode | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/9router.svg" alt="9router"><br>9router | <img width="26" src="https://raw.githubusercontent.com/aditiya-sapoy/aditiya-sapoy/main/icons/hermes.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://thesvg.org/icons/openai/dark.svg" alt="Codex"><br>Codex |
+|:---:|:---:|:---:|:---:|:---:|
 
 </div>
 
@@ -54,8 +54,8 @@
 ### 🧠 AI Agents
 <div align="center">
 
-| <img width="26" src="https://thesvg.org/icons/hermes/default.svg" alt="Hermes Agent"><br>Hermes Agent | <img width="26" src="https://thesvg.org/icons/google-antigravity/default.svg" alt="Antigravity"><br>Antigravity |
-|:---:|:---:|
+| <img width="26" src="https://thesvg.org/icons/google-antigravity/default.svg" alt="Antigravity"><br>Antigravity |
+|:---:|
 
 </div>
 
