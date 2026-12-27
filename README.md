@@ -39,7 +39,6 @@
 ---
 
 ### 🚀 Currently Building
-- **Tirta Filter Frontend:** Prototype web interaktif untuk [Tirtafilter](https://tirtafilter.id) (revisi tampilan & konsultasi WhatsApp).
 - **Agentic & RE Pipelines:** Sistem otonom dan riset keamanan system (lihat [*RE Exambrowser with VM*](https://www.threads.com/share/IFAVO0kEb)).
 
 ---
