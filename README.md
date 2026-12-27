@@ -21,6 +21,12 @@
   <a href="https://discord.com/users/1526411648229838890">
     <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white&label=Discord" alt="Discord" />
   </a>
+  <a href="https://www.threads.com/@ridho_opserkl">
+    <img src="https://img.shields.io/badge/Threads-@ridho__opserkl-000000?style=flat-square&logo=threads&logoColor=white" alt="Threads @ridho_opserkl" />
+  </a>
+  <a href="https://www.instagram.com/ridho_opserkl/">
+    <img src="https://img.shields.io/badge/Instagram-@ridho__opserkl-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram @ridho_opserkl" />
+  </a>
 </p>
 
 </div>
