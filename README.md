@@ -33,7 +33,7 @@
 
 ### ⚡ Core Focus
 - **Agentic Engineer:** Membangun agen otonom bernilai nyata (autonomous workflow, agentic loop, multi-model orchestrator) yang bekerja mandiri di background.
-- **Reverse Engineering:** Eksplorasi sistem mendalam & riset (lihat showcase Threads saya mengenai *RE Exambrowser with VM*).
+- **Reverse Engineering:** Eksplorasi sistem mendalam & riset (lihat showcase Threads saya mengenai [*RE Exambrowser with VM*](https://www.threads.com/share/IFAVO0kEb)).
 
 ---
 
