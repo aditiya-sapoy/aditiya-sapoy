@@ -18,6 +18,9 @@
     <img src="https://img.shields.io/github/followers/aditiya-sapoy?style=flat-square&color=38bdf8&label=Followers" alt="Followers" />
   </a>
   <img src="https://img.shields.io/badge/dynamic/json?style=flat-square&color=38bdf8&label=Public%20Repos&query=public_repos&url=https://api.github.com/users/aditiya-sapoy" alt="Public Repos" />
+  <a href="https://discord.com/users/1526411648229838890">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white&label=Discord" alt="Discord" />
+  </a>
 </p>
 
 </div>
@@ -93,12 +96,6 @@
 <p align="center">
   <img src="https://github-stats-extended.vercel.app/api?username=aditiya-sapoy&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" />
   <img src="https://streak-stats.demolab.com?user=aditiya-sapoy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
-<p align="center">
-  <a href="https://discord.com/users/1526411648229838890">
-    <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white&label=Discord" alt="Discord" />
-  </a>
 </p>
 
 ---
