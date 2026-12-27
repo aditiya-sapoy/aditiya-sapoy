@@ -1,3 +1,9 @@
+<p align="center">
+  <img src="assets/flag-change-mark.png" alt="aditiya-sapoy" width="100%" />
+</p>
+
+---
+
 <div align="center">
 
 <h1 align="center">Muhammd Ridho Aditiya Saputra</h1>
@@ -90,12 +96,6 @@
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=aditiya-sapoy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
-</p>
-
----
-
-<p align="center">
-  <img src="assets/flag-change-mark.png" alt="aditiya-sapoy" width="100%" />
 </p>
 
 ---
