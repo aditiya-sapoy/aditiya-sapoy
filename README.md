@@ -27,10 +27,20 @@
 
 ---
 
-### 🏛️ Education & Background
+<details>
+<summary><b>🏛️ Education & Background (Click to expand)</b></summary>
+
 - **PKBM Umar Bin Abdul Aziz** ([NPSN P9998221](https://referensi.data.kemendikdasmen.go.id/satpen/detail/P9998221)) — *Cikupa, Kab. Tangerang, Banten*
 - **Alternative Account:** `@aditiya-saputra`
 - **Portfolio / Blog:** [aditiya-sapoy.github.io](https://aditiya-sapoy.github.io)
+
+</details>
+
+---
+
+### 🚀 Currently Building
+- **Tirta Filter Frontend:** Prototype web interaktif untuk [Tirtafilter](https://tirtafilter.id) (revisi tampilan & konsultasi WhatsApp).
+- **Agentic & RE Pipelines:** Sistem otonom dan riset keamanan system (lihat [*RE Exambrowser with VM*](https://www.threads.com/share/IFAVO0kEb)).
 
 ---
 
