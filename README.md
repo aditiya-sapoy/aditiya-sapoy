@@ -39,6 +39,7 @@
 ---
 
 ### 🚀 Currently Building
+- **Website Ponpes Raudhatul Ulum:** Development progress situs pondok pesantren di [raudhatul-ulum.pages.dev](https://raudhatul-ulum.pages.dev/) — Cipeundeuy, Jambe, Kab. Tangerang.
 - **Agentic & RE Pipelines:** Sistem otonom dan riset keamanan system (lihat [*RE Exambrowser with VM*](https://www.threads.com/share/IFAVO0kEb)).
 
 ---
