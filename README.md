@@ -95,6 +95,12 @@
   <img src="https://streak-stats.demolab.com?user=aditiya-sapoy&theme=tokyonight&hide_border=true" alt="GitHub Streak" />
 </p>
 
+<p align="center">
+  <a href="https://discord.com/users/1526411648229838890">
+    <img src="https://img.shields.io/badge/Discord-5865F2?style=flat-square&logo=discord&logoColor=white&label=Discord" alt="Discord" />
+  </a>
+</p>
+
 ---
 
 <div align="center">
